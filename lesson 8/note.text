@@ -1,0 +1,27 @@
+let names = ["Alice", "Bob", "Charlie", "David", "Eve"];
+console.log(names[0]); // Alice
+names[0] = "MindX";
+console.log(names[0]); // MindX
+console.log(names);
+// BÀI TOÁN CHÈN PHẦN TỬ MẢNG
+let names = ["Alice", "Bob", "Charlie", "David", "Eve"];
+
+let insertIndex = 3;
+let newValue = "MindX";
+
+for (let i = names.length - 1; i >= insertIndex; i--) {
+  names[i + 1] = names[i];
+}
+
+names[insertIndex] = newValue;
+console.log(names);
+ #bài xóa
+let names = ["Alice", "Bob", "Charlie", "David", "Eve"];
+// bài toán xoá phần tử
+let deleteIndex = 2;
+
+for (let i = deleteIndex; i < names.length; i++) {
+  names[i] = names[i + 1];
+}
+names.length--;
+console.log(names);

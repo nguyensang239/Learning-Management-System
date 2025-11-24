@@ -1,0 +1,9 @@
+space betwwen : chia đều
+justify-content :
+space - evenly : chia 
+align - items : chỉnh sửa theo trục chiều dọc
+justify- content : theo trục ngang  (rows)
+flex grap : cho phép xuống dòng
+odoer : sắp xếp vị trí hoán đổi
+align-self : Cho phép điều chỉnh căn chỉnh của một phần tử cụ thể  
+

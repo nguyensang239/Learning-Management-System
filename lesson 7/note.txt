@@ -1,0 +1,5 @@
+// if-else : nếu - thì
+========================
+// vòng lặp for 
+// nhận đầu vào 3 biểu thức , mỗi biểu thức cách nhau bởi dấu ;
+// for (biểu thức 1 ; biểu thức 2 ; biểu thức 3 )

@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.contaner {
+    width: 100%;
+    height: 100vh;
+    opacity: 0.5;
+}
+
+.white-backgroud {
+    height: 60%;
+    background-color: white;
+}
+
+.black-backgroud {
+    height: 40%;
+    background-color: #363032;
+}
+
+.btn-show-pop-up {
+    width: 868px;
+    height: 140px;
+    background-color: #ECDAC4;
+    position: absolute;
+    top: 365px;
+    top: calc((100vh- 40% -188px /2));
+    left: calc((100% - 868px) /2);
+    right: auto;
+    border-radius: 80px;
+}
+
+#capuchino-ing {
+    width: 280px;
+    height: 280px;
+    position: absolute;
+    top: 10px;
+    right: 52px;
+    border-radius: 100%;
+}
+
+#image {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 190px;
+    right: 82px;
+    border-radius: 100%;
+}
+
+.pop-up {
+    width: 465px;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    border: 1px solid #DEE2E6;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 36px;
+    padding-top: 36px;
+}
+
+.mauxam {
+    width: 100%;
+    height: 158px;
+    /* position: absolute; */
+    border-radius: 12px;
+    background-color: #E5E5E5;
+    left: 50px;
+    bottom: 240px;
+    margin-bottom: 24px;
+
+    
+
+}
+
+h2 {
+    width: 200px;
+    height: 24px;
+    size: 20px;
+    /* position: absolute; */
+    display: flex;
+    bottom: 150px;
+    left: 30%;
+    margin-left: 140px;
+    margin-bottom: 20px;
+}
+
+p {
+    width: 385px;
+    height: 22px;
+    /* position: absolute; */
+    bottom: 110px;
+    left: 30%;
+    color: #54595E99;
+    margin-left: 135px;
+    margin-bottom: 24px;
+
+}
+
+#text-field {
+    /* position: absolute; */
+    width: 100%;
+    height: 44px;
+    top: 14px;
+    bottom: 16px;
+    right: 14px;
+    left: 16px;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    opacity: 1px;
+    border: 2px solid black
+}
+
+
+#button-submit {
+    width: 100%;
+    height: 44px;
+    background-color: #4F4F4F;
+    color: #F5F5F5;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    border-radius: 8px;
+    text-align: center;
+
+
+}
